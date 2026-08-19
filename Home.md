@@ -1,1 +1,24 @@
-Welcome to the HiWarp wiki!
+欢迎来到HiWarp的Wiki!
+<br>
+**欢迎来到多功能总页**
+# 跳转
+* [关于项目...]()
+* [关于编辑器...]()
+* [关于开发...]()
+* [关于网页...]()
+* [关于Hidream团队...]()
+# 快速访问
+* 官方网站
+  - [旧地址](https://hidream.netlify.app/)
+  - 新地址
+    - [1号链路](https://hidream.sbs)
+    - [2号链路](https://www.hidream.sbs)
+    - [3号链路](https://hidream-os.hidream.sbs)
+* GitHub页面
+  - [Release页面](https://github.com/2923fzyxfkj/HiWarp/releases)
+  - [源码页面](https://github.com/2923fzyxfkj/HiWarp/tree/code)
+  - [Wiki页面](https://github.com/2923fzyxfkj/HiWarp/wiki)
+  - [![GitHub Stars](https://img.shields.io/github/stars/2923fzyxfkj/HiWarp?style=social)](https://github.com/2923fzyxfkj/HiWarp)
+  - 
+
+
