@@ -19,6 +19,7 @@
   - [源码页面](https://github.com/2923fzyxfkj/HiWarp/tree/code)
   - [Wiki页面](https://github.com/2923fzyxfkj/HiWarp/wiki)
   - [![GitHub Stars](https://img.shields.io/github/stars/2923fzyxfkj/HiWarp?style=social)](https://github.com/2923fzyxfkj/HiWarp)
-  - 
-
+* 软件下载
+  - [Microsoft VS Code](https://code.visualstudio.com/)
+  - [Microsoft Visual Studio](https://visualstudio.microsoft.com/zh-hans/thank-you-downloading-visual-studio/?sku=Community)
 
