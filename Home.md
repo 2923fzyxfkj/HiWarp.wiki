@@ -4,7 +4,7 @@
 # 跳转
 * [关于项目...](https://github.com/2923fzyxfkj/HiWarp/wiki/%E5%85%B3%E4%BA%8EHiWarp%E9%A1%B9%E7%9B%AE)
 * [关于编辑器...]()
-* [关于开发...](https://github.com/2923fzyxfkj/HiWarp/wiki#%E5%BF%AB%E9%80%9F%E8%AE%BF%E9%97%AE)
+* [关于开发...](https://github.com/2923fzyxfkj/HiWarp/wiki/%E5%85%B3%E4%BA%8EHiWarp%E9%A1%B9%E7%9B%AE#%E5%B8%AE%E5%8A%A9%E6%88%91%E4%BB%AC%E4%B8%80%E5%90%8C%E5%BC%80%E5%8F%91hiwarp%E9%A1%B9%E7%9B%AE)
 * [关于网页...]()
 * [关于Hidream团队...]()
 # 快速访问
