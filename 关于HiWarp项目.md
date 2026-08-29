@@ -18,6 +18,12 @@
   - 绘制**柔和圆润**的**图形样式**。
 * ***作品加密***
   - 通过**AES-128**、**AES-256**、**AES-512**等多种**对称密钥加密技术**来**保护**您的作品！我们支持**密码加密**和**密钥加密**。
+## 关于HiWarp项目的信息
+### [许可证](https://github.com/2923fzyxfkj/HiWarp?tab=MIT-1-ov-file)
+* 使用了[MIT License](https://opensource.org/license/mit)
+### [README](https://github.com/2923fzyxfkj/HiWarp/tree/master?tab=readme-ov-file)
+### 制作者
+* [主要开发者](https://github.com/2923fzyxfkj)
 ## 帮助我们一同开发HiWarp项目
 ### 帮我们修改代码！
 #### PR要求
